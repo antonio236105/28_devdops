@@ -8,3 +8,4 @@ services:
     ports:
       - 5002:5000
     restart: always
+    
