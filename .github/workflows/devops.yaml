@@ -30,9 +30,7 @@ jobs:
           context: .
           push: true 
           tags: ${{ secrets.DOCKERHUB_USERNAME }}/galeria:latest
-jobs:
-  build:
-  
+          
   aws:
     name: Deploy image to aws
     needs: build
